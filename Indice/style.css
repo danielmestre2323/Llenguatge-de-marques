@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #191c40 0%, #404472 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    background: linear-gradient(135deg, #5c5f7c, #404472);
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+h1 {
+    color: #c3c0c0;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.teacher {
+    color: #b29758;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.student-name {
+    color: #c3c0c0;
+    font-size: 1.1em;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* ── Separador de bloque temático ── */
+.block-separator {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 50px 0 28px;
+}
+
+.block-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #b29758, transparent);
+    border-radius: 2px;
+}
+
+.block-label {
+    white-space: nowrap;
+    color: #b29758;
+    font-size: 0.85em;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border: 1.5px solid #b29758;
+    border-radius: 20px;
+    background: rgba(178, 151, 88, 0.08);
+    text-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+
+/* Primer separador sin margen superior extra */
+.block-separator:first-of-type {
+    margin-top: 0;
+}
+
+/* Grids de temas */
+/* Grids de temas */
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px; /* <--- Aumentado de 10px a 50px */
+}
+
+/* Grid para 2 temas centrado */
+.topics-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(350px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px; /* <--- Aumentado de 10px a 50px */
+    justify-content: center;
+}
+
+.topic-card {
+    background: #c3c0c0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.topic-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(177, 151, 88, 0.4);
+}
+
+.topic-header {
+    background: linear-gradient(135deg, #5c5f7c, #404472);
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 3px solid #b29758;
+}
+
+.header-title {
+    color: #c3c0c0;
+    font-size: 2.5em;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.topic-content {
+    padding: 25px;
+}
+
+.topic-title {
+    color: #191c40;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.topic-description {
+    color: #404472;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+}
+
+.button-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    flex: 1;
+    min-width: 140px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+}
+
+.btn-notes {
+    background: #5c5f7c;
+    color: #c3c0c0;
+}
+
+.btn-notes:hover {
+    background: #404472;
+    transform: scale(1.05);
+}
+
+.btn-exercises {
+    background: #b29758;
+    color: #191c40;
+}
+
+.btn-exercises:hover {
+    background: #9a8147;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+
+    .topics-grid,
+    .topics-grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .button-container {
+        flex-direction: column;
+    }
+
+    .btn {
+        min-width: 100%;
+    }
+
+    .header-title {
+        font-size: 2em;
+    }
+
+    .block-label {
+        font-size: 0.75em;
+        letter-spacing: 0.08em;
+        padding: 5px 12px;
+    }
+}

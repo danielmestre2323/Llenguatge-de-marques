@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<exercici1>
+
+<!-- Ejercicio 1.1 -->
+
+<persona>
+    <pais></pais>
+    <dia>21</dia>
+    <mes>10</mes>
+    <ciudad>Barcelona</ciudad>
+    <ciudad_v2>Barcelona</ciudad_v2>
+    <colores2>Naranja y verde</colores2>
+    <rojo></rojo>
+    <Aficiones>Cine, Bailar, Nadar</Aficiones>
+    <color_favorito>blanco</color_favorito>
+    <persona><nombre>Maria</nombre></persona>
+</persona>
+
+<!-- Ejercicio 1.2 -->
+
+<pacientes>
+    <paciente>
+        <nombre>jabaju</nombre>
+        <apellidos>jimelson jombo</apellidos>
+        <telefono>12356778</telefono>
+        <fecha_cita>04/08/2030</fecha_cita>
+        <hora_cita>12:12</hora_cita>
+    </paciente>
+    <paciente>
+        <nombre>seulin</nombre>
+        <apellidos>sumbarrra simbolo</apellidos>
+        <telefono>2381455</telefono>
+        <fecha_cita>09/09/2029</fecha_cita>
+        <hora_cita>14:56</hora_cita>
+    </paciente>
+    <paciente>
+        <nombre>chimbido</nombre>
+        <apellidos>chopoco chocapic</apellidos>
+        <telefono>1452535</telefono>
+        <fecha_cita>08/12/2029</fecha_cita>
+        <hora_cita>10:00</hora_cita>
+    </paciente>
+</pacientes>
+
+</exercici1>

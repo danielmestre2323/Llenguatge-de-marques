@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ejercicio2>
+
+<ejercicio2_parte1>
+  <corredor posicion="1">Manel Roure</corredor>
+
+  <coche electrico="si">Tesla</coche>
+
+  <coche tipo_combustible="gasolina">Seat Ibiza</coche>
+
+  <empleado cargo="recepcion y contabilidad">Jordi Ros</empleado>
+</ejercicio2_parte1>
+
+<coche marca="Seat" color="Rojo" matricula="B3456L" conductores="Jorge, Maria" alquiler_inicio="12/09/2023" alquiler_fin="24/09/2023" />
+
+</ejercicio2>
